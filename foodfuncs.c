@@ -12,11 +12,11 @@ void printData(unsigned int* iFoodArrayPtr, int iSize) {
        unsigned char* fhcPtr= (unsigned char*) fccPtr + 1;
         unsigned short* fsnPtr = (unsigned short*) fccPtr + 1;
 
-        printf("=============== Food Record Codes at Array Index %i ==============================\n", i);
+        printf("=============== Food Record Codes at Array Index %i ==============================\n \n", i);
         printf("The FCC Value of the Food Record %u is %c \n", iFoodArrayPtr[i], *fccPtr);
         printf("The FHC Value of the Food Record %u is %u \n", iFoodArrayPtr[i], *fhcPtr);
         printf("The FSN Value of the Food Record %u is %u \n", iFoodArrayPtr[i], *fsnPtr);
-        printf("The FSN Hex Value of the Food Record %u is %x \n", iFoodArrayPtr[i], *fsnPtr);
+        printf("The FSN Hex Value of the Food Record %u is %x \n\n", iFoodArrayPtr[i], *fsnPtr);
     }
 
 }
